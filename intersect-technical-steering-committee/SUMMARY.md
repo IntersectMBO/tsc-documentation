@@ -26,7 +26,6 @@
   * [Meeting Minutes December 02, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-december-02-2026.md)
   * [Meeting Minutes November 25, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-november-25-2026.md)
   * [Meeting Minutes November 18, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-november-18-2026.md)
-  * [Meeting Minutes November 11, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-november-11-2026.md)
   * [Meeting Minutes November 04, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-november-04-2026.md)
   * [Meeting Minutes October 28, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-october-28-2026.md)
   * [Meeting Minutes October 21, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-october-21-2026.md)
