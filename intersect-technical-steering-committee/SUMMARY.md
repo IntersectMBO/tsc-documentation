@@ -22,6 +22,7 @@
 ## Meeting Minutes
 
 * [2026 TSC Meeting Minutes](meeting-minutes/2026-tsc-meeting-minutes/README.md)
+  * [Meeting Minutes December 16, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-december-16-2026.md)
   * [Meeting Minutes December 09, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-december-09-2026.md)
   * [Meeting Minutes December 02, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-december-02-2026.md)
   * [Meeting Minutes November 25, 2026](meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-november-25-2026.md)
