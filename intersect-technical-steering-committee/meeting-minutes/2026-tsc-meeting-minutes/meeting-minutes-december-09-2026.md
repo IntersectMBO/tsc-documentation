@@ -28,6 +28,8 @@ Community Public Call: 100+ Attendees.&#x20;
 
 **Chat Transcript:** [Technical Steering Committee - PQC - 2026/12/09 - Chat Transcript](https://drive.google.com/file/d/19ZTJTymJd-L_vHz1VhohIgDIFQxta7jf/view?usp=sharing)
 
+**Questions/Answers:** [Technical Steering Committee - PQC - 2026/12/09 - Questions](https://docs.google.com/spreadsheets/d/1JsUBgDzyBbFWgV04Dsl9aqq6Uknzn5pdRO92YJ9iLdY/edit?usp=sharing)
+
 ## Agenda 9th December 2026
 
 * Presentation for Input Output Research (IOR) on Post-Quantum Crypto
