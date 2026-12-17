@@ -48,7 +48,7 @@ Community/Other Attendees
 
 * **Cancel the January 6, 2027 TSC meeting:** The committee agreed to cancel the first scheduled meeting of 2027; the next meeting will be held on January 13, 2027.
 * **Conditionally ratify the CAP12 constitutional amendment (Option B):** Rather than ratifying the proposal unmodified, the committee decided to require sign-off from both the Security Council and the Parameter Committee, ensuring no showstoppers remain.
-* **Recommend delaying CAP12 on-chain submission until January:** The committee voted 5–0 to recommend that Intersect submit the constitutional amendment during the week beginning January 4, 2027 (assuming all criteria are met), rather than before Christmas.
+* **Recommend delaying CAP12 on-chain submission until January:** The committee voted 5 Yes, 0 No, 0 Abstain to recommend that Intersect submit the constitutional amendment during the week beginning January 4, 2027 (**assuming all criteria are met**), rather than before Christmas.
 
 **Actions**
 
